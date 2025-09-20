@@ -1,0 +1,13 @@
+.button {
+    -fx-background-color:#5c30d4;
+    -fx-background-radius: 20px;
+    -fx-transition: 0.5s;
+}
+
+.button:hover {
+    -fx-background-color: #6c3bf4;
+}
+
+#title {
+    -fx-background-color: linear-gradient(to right, #5c30d4, #a381f4, #5c30d4);
+}

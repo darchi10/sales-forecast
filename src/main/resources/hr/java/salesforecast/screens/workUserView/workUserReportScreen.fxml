@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="hr.java.salesforecast.controller.workuser.WorkUserReportController">
+    <children>
+        <GridPane prefHeight="650.0" prefWidth="950.0" stylesheets="@../../css/basicScreen.css">
+            <columnConstraints>
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="225.0" minWidth="10.0" prefWidth="225.0" />
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="389.5999755859375" minWidth="10.0" prefWidth="356.79997558593743" />
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="688.8000366210938" minWidth="10.0" prefWidth="369.60002441406255" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints maxHeight="266.6000122070312" minHeight="10.0" prefHeight="100.8" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="465.99997940063474" minHeight="10.0" prefHeight="49.59999999999998" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="412.99999084472654" minHeight="10.0" prefHeight="72.00000610351563" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="412.99999084472654" minHeight="10.0" prefHeight="77.20000610351559" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="412.99999084472654" minHeight="10.0" prefHeight="73.60000000000002" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="412.99999084472654" minHeight="10.0" prefHeight="77.99996337890627" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="412.99999084472654" minHeight="10.0" prefHeight="218.8000366210938" vgrow="SOMETIMES" />
+            </rowConstraints>
+            <children>
+                <fx:include source="workUserDashboard.fxml" GridPane.rowSpan="7" />
+                <Label text="Report" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.halignment="CENTER">
+                    <font>
+                        <Font name="Comic Sans MS" size="28.0" />
+                    </font>
+                </Label>
+            <Label fx:id="titleText" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.halignment="LEFT" GridPane.rowIndex="1">
+               <font>
+                  <Font name="Comic Sans MS" size="18.0" />
+               </font>
+               <GridPane.margin>
+                  <Insets left="20.0" />
+               </GridPane.margin>
+            </Label>
+            <Label text="Company all time profit:" GridPane.columnIndex="1" GridPane.halignment="RIGHT" GridPane.rowIndex="2">
+               <font>
+                  <Font name="Comic Sans MS" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="allTimeProft" GridPane.columnIndex="2" GridPane.rowIndex="2">
+               <font>
+                  <Font name="Comic Sans MS" size="18.0" />
+               </font>
+               <GridPane.margin>
+                  <Insets left="10.0" />
+               </GridPane.margin>
+            </Label>
+            <Label text="Number of reached sale goals:" GridPane.columnIndex="1" GridPane.halignment="RIGHT" GridPane.rowIndex="3">
+               <font>
+                  <Font name="Comic Sans MS" size="18.0" />
+               </font>
+            </Label>
+            <Label text="Number of failed sale goals:" GridPane.columnIndex="1" GridPane.halignment="RIGHT" GridPane.rowIndex="4">
+               <font>
+                  <Font name="Comic Sans MS" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="reachedSaleGoalsLabel" GridPane.columnIndex="2" GridPane.rowIndex="3">
+               <font>
+                  <Font name="Comic Sans MS" size="18.0" />
+               </font>
+               <GridPane.margin>
+                  <Insets left="10.0" />
+               </GridPane.margin>
+            </Label>
+            <Label fx:id="failedSaleGoalsLabel" GridPane.columnIndex="2" GridPane.rowIndex="4">
+               <font>
+                  <Font name="Comic Sans MS" size="18.0" />
+               </font>
+               <GridPane.margin>
+                  <Insets left="10.0" />
+               </GridPane.margin>
+            </Label>
+            <Label prefWidth="300.0" text="Here you can see number of sales for every product in this company" wrapText="true" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="5">
+               <font>
+                  <Font name="Comic Sans MS" size="18.0" />
+               </font>
+            </Label>
+            <ListView fx:id="productsNumberOfSaleListView" prefHeight="200.0" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="6">
+               <GridPane.margin>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </GridPane.margin>
+            </ListView>
+            <Label prefWidth="300.0" text="Here you can see all sale goals for this company" wrapText="true" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="5">
+               <font>
+                  <Font name="Comic Sans MS" size="18.0" />
+               </font>
+            </Label>
+            <ListView fx:id="companySaleGoals" prefHeight="200.0" prefWidth="200.0" GridPane.columnIndex="2" GridPane.rowIndex="6">
+               <GridPane.margin>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </GridPane.margin>
+            </ListView>
+            </children>
+        </GridPane>
+    </children>
+</VBox>

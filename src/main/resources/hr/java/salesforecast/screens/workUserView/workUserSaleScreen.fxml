@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="hr.java.salesforecast.controller.workuser.WorkUserSaleController">
+    <children>
+        <GridPane prefHeight="650.0" prefWidth="950.0" stylesheets="@../../css/basicScreen.css">
+            <columnConstraints>
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="225.0" minWidth="10.0" prefWidth="100.0" />
+                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints maxHeight="254.60001220703123" minHeight="10.0" prefHeight="72.99999694824218" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="254.60001220703123" minHeight="10.0" prefHeight="59.79999389648438" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="254.60001220703123" minHeight="10.0" prefHeight="94.6" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="332.79999389648435" minHeight="10.0" prefHeight="89.80002441406253" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="332.79999389648435" minHeight="10.0" prefHeight="78.0" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="332.79999389648435" minHeight="10.0" prefHeight="62.79997558593749" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="204.40001220703118" minHeight="10.0" prefHeight="128.40002441406244" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="123.39996337890625" minHeight="10.0" prefHeight="73.20001220703125" vgrow="SOMETIMES" />
+            </rowConstraints>
+            <children>
+                <fx:include source="workUserDashboard.fxml" GridPane.rowSpan="8" />
+                <Label text="Sales" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.halignment="CENTER">
+                    <font>
+                        <Font name="Comic Sans MS" size="24.0" />
+                    </font></Label>
+                <TableView fx:id="salesTableView" prefHeight="200.0" prefWidth="200.0" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.rowIndex="6" GridPane.rowSpan="2">
+                    <columns>
+                        <TableColumn fx:id="productTableColumn" prefWidth="203.1999603509903" text="Product" />
+                        <TableColumn fx:id="quantityTableColumn" prefWidth="188.00006103515625" text="Quantity" />
+                        <TableColumn fx:id="dateTableColumn" prefWidth="177.60006713867188" text="Date of sale" />
+                        <TableColumn fx:id="taxTableColumn" prefWidth="152.79998779296875" text="Tax" />
+                    </columns>
+                </TableView>
+                <Label text="Enter minimum quantity:" GridPane.columnIndex="1" GridPane.halignment="RIGHT" GridPane.rowIndex="2">
+                    <GridPane.margin>
+                        <Insets right="10.0" />
+                    </GridPane.margin>
+                    <font>
+                        <Font name="Comic Sans MS" size="18.0" />
+                    </font>
+                </Label>
+                <Label text="Choose product:" GridPane.columnIndex="1" GridPane.halignment="RIGHT" GridPane.rowIndex="3">
+                    <GridPane.margin>
+                        <Insets right="10.0" />
+                    </GridPane.margin>
+                    <font>
+                        <Font name="Comic Sans MS" size="18.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="quantityTextField" GridPane.columnIndex="2" GridPane.rowIndex="2">
+                    <GridPane.margin>
+                        <Insets left="15.0" right="15.0" />
+                    </GridPane.margin>
+                </TextField>
+                <ComboBox fx:id="productComboBox" prefHeight="26.0" prefWidth="166.0" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="3" />
+                <Label text="Choose date from:" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="4" GridPane.valignment="TOP">
+                    <font>
+                        <Font name="Comic Sans MS" size="18.0" />
+                    </font>
+                </Label>
+                <Label text="Choose date to:" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="4" GridPane.valignment="TOP">
+                    <font>
+                        <Font name="Comic Sans MS" size="18.0" />
+                    </font>
+                </Label>
+                <DatePicker fx:id="dateFromDatePicker" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="4" GridPane.valignment="BOTTOM" />
+                <DatePicker fx:id="dateToDatePicker" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="4" GridPane.valignment="BOTTOM" />
+                <Button mnemonicParsing="false" onAction="#filter" text="Search" textFill="WHITE" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.halignment="CENTER" GridPane.rowIndex="5" />
+            <Label fx:id="companyLabel" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.rowIndex="1">
+               <GridPane.margin>
+                  <Insets left="15.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Comic Sans MS" size="18.0" />
+               </font>
+            </Label>
+            <Hyperlink onAction="#showAddNewSaleScreen" text="Click this to add new Sale" GridPane.columnIndex="2" GridPane.halignment="RIGHT" GridPane.rowIndex="1">
+               <GridPane.margin>
+                  <Insets right="15.0" />
+               </GridPane.margin>
+            </Hyperlink>
+            </children>
+        </GridPane>
+    </children>
+</VBox>

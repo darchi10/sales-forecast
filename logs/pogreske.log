@@ -1,0 +1,1498 @@
+2025-01-25 16:10:02,717 INFO [main] h.j.s.m.HelloApplication [HelloApplication.java:27] Application started
+2025-01-25 16:10:39,042 INFO [main] h.j.s.m.HelloApplication [HelloApplication.java:27] Application started
+2025-02-01 13:21:22,156 INFO [main] h.j.s.m.HelloApplication [HelloApplication.java:27] Application started
+2025-02-01 13:49:24,917 INFO [main] h.j.s.m.HelloApplication [HelloApplication.java:27] Application started
+2025-02-01 13:49:44,494 INFO [main] h.j.s.m.HelloApplication [HelloApplication.java:27] Application started
+2025-02-01 14:37:23,002 INFO [main] h.j.s.m.HelloApplication [HelloApplication.java:27] Application started
+2025-02-01 15:46:20,282 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:27] Application started
+2025-02-01 15:49:55,577 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:27] Application started
+2025-02-01 15:50:25,368 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:27] Application started
+2025-02-01 16:03:21,583 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:27] Application started
+2025-02-01 16:04:16,784 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:27] Application started
+2025-02-01 16:09:24,444 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:27] Application started
+2025-02-01 17:20:22,377 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:27] Application started
+2025-02-01 19:12:23,139 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:27] Application started
+2025-02-01 20:09:42,109 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:27] Application started
+2025-02-01 20:10:28,704 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:27] Application started
+2025-02-01 20:12:38,275 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:27] Application started
+2025-02-01 23:55:02,669 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:27] Application started
+2025-02-01 23:58:22,797 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:27] Application started
+2025-02-02 00:16:22,739 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:31] Application started
+2025-02-02 00:16:49,943 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:31] Application started
+2025-02-02 00:19:12,179 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:31] Application started
+2025-02-02 00:26:11,613 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:31] Application started
+2025-02-02 00:26:43,921 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:31] Application started
+2025-02-02 00:27:22,345 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:31] Application started
+2025-02-02 00:32:39,720 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:31] Application started
+2025-02-02 00:33:22,170 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:31] Application started
+2025-02-02 00:34:03,681 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-02 00:34:30,256 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-02 11:47:32,328 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-02 11:58:22,962 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-02 17:52:37,553 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 11:56:04,001 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 12:01:19,375 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 13:21:40,751 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 13:25:42,344 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 13:45:55,442 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 13:47:22,545 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 13:53:10,604 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 18:00:02,199 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 18:02:25,327 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 18:28:11,427 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 19:22:12,697 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 19:24:39,506 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 19:25:44,114 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 19:28:46,014 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 20:21:12,363 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-03 20:27:16,037 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 11:36:22,738 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 12:28:10,444 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 14:05:13,463 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 14:39:02,988 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 14:58:58,188 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 15:01:09,023 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 15:01:42,075 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 15:49:03,052 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 15:58:31,548 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 15:59:29,401 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 18:29:27,751 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 18:39:10,317 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 18:39:57,150 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 18:40:56,666 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 19:17:20,310 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-04 19:21:58,382 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-05 12:09:00,483 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-05 13:04:28,152 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-05 19:14:14,016 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-05 20:03:10,577 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-05 20:15:32,351 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-05 21:38:34,478 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-05 21:54:00,827 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 13:14:12,158 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 17:55:13,499 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 17:59:43,838 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 18:07:59,032 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 18:10:36,094 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 18:12:52,221 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 18:16:45,859 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 21:24:24,083 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 21:25:09,221 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 22:19:59,890 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 22:23:27,341 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 22:34:45,773 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 22:35:15,026 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 22:39:35,891 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 22:43:17,750 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 22:44:47,223 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 22:49:10,030 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-06 22:50:14,964 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-07 01:06:32,946 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-07 01:07:13,953 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-07 15:58:55,604 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-07 16:32:07,034 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-07 16:35:24,780 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-07 16:36:24,684 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-07 17:40:32,602 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-07 17:42:33,219 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-07 19:29:19,358 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-07 19:33:00,501 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-07 19:34:10,732 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-07 19:39:57,732 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 11:44:28,337 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 11:50:20,700 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 12:22:16,743 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 12:38:27,198 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 12:40:39,157 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 12:51:51,575 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 12:53:05,076 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 12:55:44,180 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 12:58:54,789 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 13:18:30,353 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 13:25:46,401 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 14:30:16,819 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 15:31:49,948 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 15:32:55,275 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 15:36:33,704 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 15:36:44,926 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 15:44:24,391 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 15:58:19,476 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 16:10:13,007 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 16:17:56,184 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 16:37:03,342 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 16:38:16,774 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 16:41:52,003 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 16:43:12,313 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 16:45:39,098 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 16:48:31,562 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 16:52:57,672 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 16:56:38,617 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 16:58:50,070 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 17:00:28,112 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 17:02:39,217 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 17:07:15,653 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 17:08:18,354 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 17:11:08,053 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 17:11:47,743 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 17:13:17,064 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 17:14:58,123 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 17:16:09,051 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 17:18:57,426 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 17:23:19,215 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 17:56:17,560 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 17:57:34,912 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 17:59:02,313 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 18:10:03,202 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 18:12:32,878 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 18:16:46,796 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 18:17:53,370 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 18:19:07,286 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 19:21:11,899 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 19:23:54,643 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 19:25:43,446 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 19:27:43,102 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 19:31:30,302 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 19:34:28,719 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 19:37:04,324 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 19:38:41,587 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-08 20:22:26,388 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:32] Application started
+2025-02-09 11:47:11,535 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:45] Application started
+2025-02-09 12:50:25,957 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:45] Application started
+2025-02-09 14:18:10,941 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 14:25:45,760 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 14:31:14,996 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 14:33:20,961 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 14:35:35,008 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 14:37:44,644 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 14:40:18,776 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 14:42:39,821 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 14:44:02,549 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 15:31:40,492 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 15:37:22,031 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 15:40:35,173 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 15:42:03,081 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 16:55:25,963 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 16:56:33,479 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 17:03:16,325 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 17:06:20,084 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 17:09:18,930 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 17:10:13,035 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 17:17:56,030 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 17:23:01,551 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 17:24:40,136 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 17:27:36,647 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 19:13:02,561 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 19:38:03,579 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 19:41:41,305 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 19:44:17,776 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 20:24:16,847 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 20:45:09,945 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 20:47:09,761 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-09 20:48:21,240 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-10 10:42:34,708 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-10 10:53:03,551 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-10 11:03:31,766 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-10 11:14:43,691 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-10 11:15:26,416 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-10 11:16:11,487 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-10 11:20:48,452 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-10 11:24:59,872 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:49] Application started
+2025-02-10 13:52:11,983 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 13:53:07,602 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 14:16:44,630 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 15:05:27,808 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 15:07:22,332 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 15:14:18,719 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 15:18:34,252 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 15:23:58,314 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 15:30:42,095 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 15:34:41,007 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 15:37:15,214 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 17:11:45,458 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 17:14:07,714 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 17:15:21,530 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 17:17:43,436 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 17:22:54,090 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 17:36:24,485 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 17:42:15,884 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 17:44:02,938 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 17:56:15,350 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 18:36:06,537 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 18:36:24,288 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 18:39:47,923 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:47] Application started
+2025-02-10 19:12:22,070 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:48] Application started
+2025-02-10 19:17:05,164 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:48] Application started
+2025-02-10 19:27:20,884 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:48] Application started
+2025-02-10 19:30:27,487 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:48] Application started
+2025-02-10 19:58:41,562 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:48] Application started
+2025-02-10 20:32:13,202 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:48] Application started
+2025-02-10 20:33:47,749 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:48] Application started
+2025-02-10 20:38:21,012 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:48] Application started
+2025-02-11 11:05:49,215 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:48] Application started
+2025-02-11 11:21:15,635 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:48] Application started
+2025-02-11 11:24:56,827 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:48] Application started
+2025-02-11 11:26:09,822 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:48] Application started
+2025-02-11 11:32:16,927 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:48] Application started
+2025-02-11 11:40:19,445 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:48] Application started
+2025-02-11 16:09:06,183 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:44] Application started
+2025-02-11 16:09:46,438 INFO [JavaFX Application Thread] h.j.s.c.RegisterScreenController [RegisterScreenController.java:60] Someone has already got account with username:workIkea
+hr.java.salesforecast.exception.NameAlreadyExistsException: Someone has already got account with username:workIkea
+	at hr.java.salesforecast/hr.java.salesforecast.model.User.usernameExistsCheck(User.java:77)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.RegisterScreenController.registerUser(RegisterScreenController.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1852)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-02-11 17:51:57,360 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:44] Application started
+2025-02-11 17:52:41,469 ERROR [JavaFX Application Thread] h.j.s.r.UserRepository [UserRepository.java:164] Error occurred while accessing the database
+2025-02-11 17:55:22,544 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:44] Application started
+2025-02-11 20:00:03,157 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:60] Application started
+2025-02-12 10:14:26,523 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 10:16:34,056 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 10:19:29,546 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 10:25:07,402 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 10:27:43,484 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 11:01:53,831 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 11:03:50,755 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 11:17:08,159 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 11:17:32,627 ERROR [JavaFX Application Thread] h.j.s.c.a.ProductAddController [ProductAddController.java:80] Character d is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+java.lang.NumberFormatException: Character d is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:629)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:518)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:924)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.ProductAddController.addProduct(ProductAddController.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1854)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-02-12 11:26:59,139 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 11:28:55,943 ERROR [JavaFX Application Thread] h.j.s.c.a.ProductAddController [ProductAddController.java:80] Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+java.lang.NumberFormatException: Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:629)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:518)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:924)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.ProductAddController.addProduct(ProductAddController.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1854)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-02-12 11:29:33,549 ERROR [JavaFX Application Thread] h.j.s.c.a.CompanyAddController [CompanyAddController.java:119] For input string: "asd"
+java.lang.NumberFormatException: For input string: "asd"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:588)
+	at java.base/java.lang.Integer.parseInt(Integer.java:685)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanyAddController.addSaleGoal(CompanyAddController.java:117)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1854)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-02-12 11:29:37,684 ERROR [JavaFX Application Thread] h.j.s.c.a.CompanyAddController [CompanyAddController.java:119] For input string: "asd"
+java.lang.NumberFormatException: For input string: "asd"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:588)
+	at java.base/java.lang.Integer.parseInt(Integer.java:685)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanyAddController.addSaleGoal(CompanyAddController.java:117)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1854)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-02-12 11:31:42,031 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 11:40:11,436 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 11:59:27,073 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 11:59:50,010 ERROR [JavaFX Application Thread] h.j.s.c.a.CompanySearchController [CompanySearchController.java:91] Error while trying to load FXML file
+hr.java.salesforecast.exception.LoadingFXMLFileException: Error while trying to load FXML file
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.showEditScreen(CompanySearchController.java:148)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.lambda$initialize$5(CompanySearchController.java:89)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$ClickGenerator.postProcess(Scene.java:3602)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3906)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: javafx.fxml.LoadException: 
+/C:/Users/dario/OneDrive/Radna%20površina/faks/Java/projekt/SalesForecastProject/target/classes/hr/java/salesforecast/screens/adminView/companiesEditScreen.fxml
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2714)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2684)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.showEditScreen(CompanySearchController.java:137)
+	... 33 common frames omitted
+Caused by: java.lang.reflect.InvocationTargetException: null
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:115)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2680)
+	... 36 common frames omitted
+Caused by: java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because the return value of "javafx.scene.control.ComboBox.getValue()" is null
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanyEditController.initialize(CompanyEditController.java:85)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	... 43 common frames omitted
+2025-02-12 11:59:51,759 ERROR [JavaFX Application Thread] h.j.s.c.a.CompanySearchController [CompanySearchController.java:91] Error while trying to load FXML file
+hr.java.salesforecast.exception.LoadingFXMLFileException: Error while trying to load FXML file
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.showEditScreen(CompanySearchController.java:148)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.lambda$initialize$5(CompanySearchController.java:89)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$ClickGenerator.postProcess(Scene.java:3602)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3906)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: javafx.fxml.LoadException: 
+/C:/Users/dario/OneDrive/Radna%20površina/faks/Java/projekt/SalesForecastProject/target/classes/hr/java/salesforecast/screens/adminView/companiesEditScreen.fxml
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2714)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2684)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.showEditScreen(CompanySearchController.java:137)
+	... 33 common frames omitted
+Caused by: java.lang.reflect.InvocationTargetException: null
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:115)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2680)
+	... 36 common frames omitted
+Caused by: java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because the return value of "javafx.scene.control.ComboBox.getValue()" is null
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanyEditController.initialize(CompanyEditController.java:85)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	... 43 common frames omitted
+2025-02-12 12:00:01,765 ERROR [JavaFX Application Thread] h.j.s.c.a.CompanySearchController [CompanySearchController.java:91] Error while trying to load FXML file
+hr.java.salesforecast.exception.LoadingFXMLFileException: Error while trying to load FXML file
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.showEditScreen(CompanySearchController.java:148)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.lambda$initialize$5(CompanySearchController.java:89)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$ClickGenerator.postProcess(Scene.java:3602)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3906)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: javafx.fxml.LoadException: 
+/C:/Users/dario/OneDrive/Radna%20površina/faks/Java/projekt/SalesForecastProject/target/classes/hr/java/salesforecast/screens/adminView/companiesEditScreen.fxml
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2714)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2684)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.showEditScreen(CompanySearchController.java:137)
+	... 33 common frames omitted
+Caused by: java.lang.reflect.InvocationTargetException: null
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:115)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2680)
+	... 36 common frames omitted
+Caused by: java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because the return value of "javafx.scene.control.ComboBox.getValue()" is null
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanyEditController.initialize(CompanyEditController.java:85)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	... 43 common frames omitted
+2025-02-12 12:00:03,050 ERROR [JavaFX Application Thread] h.j.s.c.a.CompanySearchController [CompanySearchController.java:91] Error while trying to load FXML file
+hr.java.salesforecast.exception.LoadingFXMLFileException: Error while trying to load FXML file
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.showEditScreen(CompanySearchController.java:148)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.lambda$initialize$5(CompanySearchController.java:89)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$ClickGenerator.postProcess(Scene.java:3602)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3906)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: javafx.fxml.LoadException: 
+/C:/Users/dario/OneDrive/Radna%20površina/faks/Java/projekt/SalesForecastProject/target/classes/hr/java/salesforecast/screens/adminView/companiesEditScreen.fxml
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2714)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2684)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.showEditScreen(CompanySearchController.java:137)
+	... 33 common frames omitted
+Caused by: java.lang.reflect.InvocationTargetException: null
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:115)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2680)
+	... 36 common frames omitted
+Caused by: java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because the return value of "javafx.scene.control.ComboBox.getValue()" is null
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanyEditController.initialize(CompanyEditController.java:85)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	... 43 common frames omitted
+2025-02-12 12:00:04,880 ERROR [JavaFX Application Thread] h.j.s.c.a.CompanySearchController [CompanySearchController.java:91] Error while trying to load FXML file
+hr.java.salesforecast.exception.LoadingFXMLFileException: Error while trying to load FXML file
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.showEditScreen(CompanySearchController.java:148)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.lambda$initialize$5(CompanySearchController.java:89)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$ClickGenerator.postProcess(Scene.java:3602)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3906)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: javafx.fxml.LoadException: 
+/C:/Users/dario/OneDrive/Radna%20površina/faks/Java/projekt/SalesForecastProject/target/classes/hr/java/salesforecast/screens/adminView/companiesEditScreen.fxml
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2714)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2684)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.showEditScreen(CompanySearchController.java:137)
+	... 33 common frames omitted
+Caused by: java.lang.reflect.InvocationTargetException: null
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:115)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2680)
+	... 36 common frames omitted
+Caused by: java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because the return value of "javafx.scene.control.ComboBox.getValue()" is null
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanyEditController.initialize(CompanyEditController.java:85)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	... 43 common frames omitted
+2025-02-12 12:00:05,963 ERROR [JavaFX Application Thread] h.j.s.c.a.CompanySearchController [CompanySearchController.java:91] Error while trying to load FXML file
+hr.java.salesforecast.exception.LoadingFXMLFileException: Error while trying to load FXML file
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.showEditScreen(CompanySearchController.java:148)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.lambda$initialize$5(CompanySearchController.java:89)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$ClickGenerator.postProcess(Scene.java:3602)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3906)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: javafx.fxml.LoadException: 
+/C:/Users/dario/OneDrive/Radna%20površina/faks/Java/projekt/SalesForecastProject/target/classes/hr/java/salesforecast/screens/adminView/companiesEditScreen.fxml
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2714)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2684)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.showEditScreen(CompanySearchController.java:137)
+	... 33 common frames omitted
+Caused by: java.lang.reflect.InvocationTargetException: null
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:115)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2680)
+	... 36 common frames omitted
+Caused by: java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because the return value of "javafx.scene.control.ComboBox.getValue()" is null
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanyEditController.initialize(CompanyEditController.java:85)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	... 43 common frames omitted
+2025-02-12 12:00:14,733 ERROR [JavaFX Application Thread] h.j.s.c.a.CompanySearchController [CompanySearchController.java:91] Error while trying to load FXML file
+hr.java.salesforecast.exception.LoadingFXMLFileException: Error while trying to load FXML file
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.showEditScreen(CompanySearchController.java:148)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.lambda$initialize$5(CompanySearchController.java:89)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$ClickGenerator.postProcess(Scene.java:3602)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3906)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: javafx.fxml.LoadException: 
+/C:/Users/dario/OneDrive/Radna%20površina/faks/Java/projekt/SalesForecastProject/target/classes/hr/java/salesforecast/screens/adminView/companiesEditScreen.fxml
+
+	at javafx.fxml/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2714)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2684)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2555)
+	at javafx.fxml/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2523)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanySearchController.showEditScreen(CompanySearchController.java:137)
+	... 33 common frames omitted
+Caused by: java.lang.reflect.InvocationTargetException: null
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:115)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2680)
+	... 36 common frames omitted
+Caused by: java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because the return value of "javafx.scene.control.ComboBox.getValue()" is null
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanyEditController.initialize(CompanyEditController.java:85)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	... 43 common frames omitted
+2025-02-12 12:01:45,277 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 12:03:41,365 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 12:20:43,483 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 12:24:20,715 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 12:26:24,374 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 12:29:24,757 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 12:33:08,810 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 12:33:52,896 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 12:34:36,479 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 12:37:12,590 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 12:39:10,864 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 12:40:06,365 ERROR [JavaFX Application Thread] h.j.s.c.a.CompanyEditController [CompanyEditController.java:214] For input string: "asd"
+java.lang.NumberFormatException: For input string: "asd"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:588)
+	at java.base/java.lang.Integer.parseInt(Integer.java:685)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanyEditController.addSaleGoal(CompanyEditController.java:212)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1854)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-02-12 12:51:50,881 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-12 13:14:13,837 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-16 12:14:30,851 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-16 12:15:53,835 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-16 14:25:59,693 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-16 14:29:31,081 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-16 14:32:47,384 ERROR [JavaFX Application Thread] h.j.s.c.a.ProductEditController [InputValidatorUtilis.java:36] For input string: "-4.50"
+java.lang.NumberFormatException: For input string: "-4.50"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:588)
+	at java.base/java.lang.Integer.parseInt(Integer.java:685)
+	at hr.java.salesforecast/hr.java.salesforecast.utilis.InputValidatorUtilis.validateIntegerNumber(InputValidatorUtilis.java:34)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.ProductEditController.updateElectronicProduct(ProductEditController.java:130)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.ProductEditController.editProduct(ProductEditController.java:106)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1852)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-02-16 14:34:13,539 ERROR [JavaFX Application Thread] h.j.s.c.a.ProductEditController [InputValidatorUtilis.java:36] For input string: "4.50"
+java.lang.NumberFormatException: For input string: "4.50"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:588)
+	at java.base/java.lang.Integer.parseInt(Integer.java:685)
+	at hr.java.salesforecast/hr.java.salesforecast.utilis.InputValidatorUtilis.validateIntegerNumber(InputValidatorUtilis.java:34)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.ProductEditController.updateElectronicProduct(ProductEditController.java:130)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.ProductEditController.editProduct(ProductEditController.java:106)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1852)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-02-16 14:55:54,623 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-16 14:59:08,147 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-16 15:02:04,804 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-16 15:03:05,212 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-16 15:04:40,247 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-16 15:07:46,767 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-16 15:25:16,010 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-16 15:35:31,288 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-17 13:45:19,406 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:61] Application started
+2025-02-18 13:27:59,633 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:65] Application started
+2025-02-18 13:34:23,823 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:65] Application started
+2025-02-18 13:41:59,642 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:65] Application started
+2025-02-19 15:11:56,992 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:58] Application started
+2025-02-19 15:19:32,257 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:58] Application started
+2025-02-19 15:35:12,713 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:58] Application started
+2025-02-19 15:35:12,946 ERROR [JavaFX Application Thread] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:43] Error while trying to load FXML file
+2025-02-19 15:36:22,742 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:58] Application started
+2025-02-19 15:37:46,015 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:58] Application started
+2025-02-19 16:06:06,411 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:58] Application started
+2025-02-19 16:10:18,768 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:58] Application started
+2025-02-19 19:18:25,904 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:58] Application started
+2025-02-19 21:50:21,135 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:58] Application started
+2025-02-19 21:51:09,355 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:58] Application started
+2025-02-19 21:53:10,624 ERROR [JavaFX Application Thread] h.j.s.c.a.CompanyAddController [InputValidatorUtilis.java:61] For input string: "wer"
+java.lang.NumberFormatException: For input string: "wer"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:588)
+	at java.base/java.lang.Integer.parseInt(Integer.java:685)
+	at hr.java.salesforecast/hr.java.salesforecast.utilis.InputValidatorUtilis.validateIntegerNumber(InputValidatorUtilis.java:59)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanyAddController.addSaleGoal(CompanyAddController.java:173)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1854)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-02-19 21:53:59,191 ERROR [JavaFX Application Thread] h.j.s.c.a.CompanyEditController [InputValidatorUtilis.java:61] For input string: "+"
+java.lang.NumberFormatException: For input string: "+"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:588)
+	at java.base/java.lang.Integer.parseInt(Integer.java:685)
+	at hr.java.salesforecast/hr.java.salesforecast.utilis.InputValidatorUtilis.validateIntegerNumber(InputValidatorUtilis.java:59)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.CompanyEditController.addSaleGoal(CompanyEditController.java:224)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1854)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-02-19 21:56:03,396 ERROR [JavaFX Application Thread] h.j.s.c.a.ProductAddController [InputValidatorUtilis.java:38] Character w is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+java.lang.NumberFormatException: Character w is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:629)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:518)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:924)
+	at hr.java.salesforecast/hr.java.salesforecast.utilis.InputValidatorUtilis.validateBigDecimalNumber(InputValidatorUtilis.java:36)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.ProductAddController.createProductSubtype(ProductAddController.java:171)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.ProductAddController.addProduct(ProductAddController.java:107)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1854)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-02-19 21:56:38,268 ERROR [JavaFX Application Thread] h.j.s.c.a.ProductEditController [InputValidatorUtilis.java:38] Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+java.lang.NumberFormatException: Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:629)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:518)
+	at java.base/java.math.BigDecimal.<init>(BigDecimal.java:924)
+	at hr.java.salesforecast/hr.java.salesforecast.utilis.InputValidatorUtilis.validateBigDecimalNumber(InputValidatorUtilis.java:36)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.admin.ProductEditController.editProduct(ProductEditController.java:114)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1852)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-02-19 22:03:27,517 INFO [JavaFX Application Thread] h.j.s.c.RegisterScreenController [RegisterScreenController.java:72] Someone has already got account with username:basicTEST
+hr.java.salesforecast.exception.NameAlreadyExistsException: Someone has already got account with username:basicTEST
+	at hr.java.salesforecast/hr.java.salesforecast.model.User.usernameExistsCheck(User.java:88)
+	at hr.java.salesforecast/hr.java.salesforecast.controller.RegisterScreenController.registerUser(RegisterScreenController.java:70)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1852)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-02-19 23:31:48,557 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:58] Application started
+2025-02-19 23:32:02,498 ERROR [JavaFX Application Thread] h.j.s.r.UserRepository [UserRepository.java:190] Error occurred while accessing the database
+2025-02-19 23:32:05,474 ERROR [JavaFX Application Thread] h.j.s.r.UserRepository [UserRepository.java:190] Error occurred while accessing the database
+2025-02-19 23:32:29,921 ERROR [JavaFX Application Thread] h.j.s.r.UserRepository [UserRepository.java:190] Error occurred while accessing the database
+2025-02-19 23:32:48,202 ERROR [JavaFX Application Thread] h.j.s.r.UserRepository [UserRepository.java:190] Error occurred while accessing the database
+2025-02-20 11:37:09,819 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:58] Application started
+2025-02-20 11:56:17,584 INFO [main] h.j.s.m.SalesForecastApplication [SalesForecastApplication.java:58] Application started

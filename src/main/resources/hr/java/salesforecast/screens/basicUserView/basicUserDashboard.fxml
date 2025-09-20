@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="650.0" prefWidth="225.0" styleClass="background" stylesheets="@../../css/dashboard.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="hr.java.salesforecast.controller.basicuser.BasicUserDashboardController">
+    <children>
+        <Label text="Sales" textFill="WHITE">
+            <VBox.margin>
+                <Insets left="40.0" top="35.0" />
+            </VBox.margin>
+            <font>
+                <Font name="Comic Sans MS" size="36.0" />
+            </font>
+        </Label>
+        <Label text="Forecast" textFill="WHITE">
+            <VBox.margin>
+                <Insets left="50.0" />
+            </VBox.margin>
+            <font>
+                <Font name="Comic Sans MS" size="36.0" />
+            </font>
+        </Label>
+      <Label fx:id="usernameLabel" textFill="WHITE" wrapText="true">
+         <font>
+            <Font name="Comic Sans MS" size="16.0" />
+         </font>
+         <VBox.margin>
+            <Insets left="50.0" top="20.0" />
+         </VBox.margin>
+      </Label>
+        <Button mnemonicParsing="false" onAction="#showSaleScreen" prefWidth="120.0" text="Sales">
+            <VBox.margin>
+                <Insets left="50.0" top="60.0" />
+            </VBox.margin>
+            <padding>
+                <Insets bottom="8.0" left="30.0" right="25.0" top="8.0" />
+            </padding>
+        </Button>
+        <Button mnemonicParsing="false" onAction="#showForecastScreen" prefWidth="120.0" text="Forecast">
+            <VBox.margin>
+                <Insets left="50.0" top="60.0" />
+            </VBox.margin>
+            <padding>
+                <Insets bottom="8.0" top="8.0" />
+            </padding>
+        </Button>
+        <Button mnemonicParsing="false" onAction="#showLoginScreen" prefWidth="120.0" text="LogOut">
+            <VBox.margin>
+                <Insets left="50.0" top="60.0" />
+            </VBox.margin>
+            <padding>
+                <Insets bottom="8.0" top="8.0" />
+            </padding>
+        </Button>
+    </children>
+</VBox>

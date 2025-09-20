@@ -1,0 +1,24 @@
+.table-view .column-header {
+    -fx-background-color: #5c30d4;
+}
+
+.table-view .column-header .label{
+    -fx-text-fill: white;
+    -fx-border-color: black;
+    -fx-border-width: 0 1px 0 0;
+    -fx-padding: 5px;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #a484ff;
+}
+
+.button {
+    -fx-background-color:#5c30d4;
+    -fx-background-radius: 10px;
+    -fx-transition: 0.5s;
+}
+
+.button:hover {
+    -fx-background-color: #6c3bf4;
+}

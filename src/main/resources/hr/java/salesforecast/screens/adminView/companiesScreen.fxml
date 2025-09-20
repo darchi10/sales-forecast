@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="hr.java.salesforecast.controller.admin.CompanySearchController">
+   <children>
+      <GridPane prefHeight="650.0" prefWidth="950.0" stylesheets="@../../css/basicScreen.css">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="225.0" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints maxHeight="228.60001220703126" minHeight="10.0" prefHeight="108.19999694824219" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="380.40000381469724" minHeight="10.0" prefHeight="94.59999999999998" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="236.60001220703123" minHeight="10.0" prefHeight="88.19999999999999" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="140.80001220703127" minHeight="10.0" prefHeight="91.80002441406248" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="140.80001220703127" minHeight="10.0" prefHeight="62.99997558593748" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="139.79996337890623" minHeight="10.0" prefHeight="139.79996337890623" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="121.60001220703123" minHeight="10.0" prefHeight="121.60001220703123" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+             <fx:include source="adminDashboard.fxml" GridPane.rowSpan="7" />
+            <Label text="Companies" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.halignment="CENTER">
+               <font>
+                  <Font name="Comic Sans MS" size="24.0" />
+               </font>
+            </Label>
+            <Hyperlink onAction="#showAddCompanyScreen" text="Click this to add new Company" GridPane.columnIndex="2" GridPane.halignment="RIGHT" GridPane.valignment="BOTTOM">
+               <GridPane.margin>
+                  <Insets right="20.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Comic Sans MS" size="13.0" />
+               </font>
+            </Hyperlink>
+            <Label text="Enter name:" GridPane.columnIndex="1" GridPane.halignment="RIGHT" GridPane.rowIndex="1">
+               <font>
+                  <Font name="Comic Sans MS" size="18.0" />
+               </font>
+               <GridPane.margin>
+                  <Insets right="10.0" />
+               </GridPane.margin></Label>
+            <Label text="Choose country:" GridPane.columnIndex="1" GridPane.halignment="RIGHT" GridPane.rowIndex="2">
+               <font>
+                  <Font name="Comic Sans MS" size="18.0" />
+               </font>
+               <GridPane.margin>
+                  <Insets right="10.0" />
+               </GridPane.margin></Label>
+            <Label text="Choose Product:" GridPane.columnIndex="1" GridPane.halignment="RIGHT" GridPane.rowIndex="3">
+               <font>
+                  <Font name="Comic Sans MS" size="18.0" />
+               </font>
+               <GridPane.margin>
+                  <Insets right="10.0" />
+               </GridPane.margin></Label>
+            <Label GridPane.columnIndex="1" GridPane.halignment="RIGHT" GridPane.rowIndex="5" />
+            <TableView fx:id="companyTableView" prefHeight="200.0" prefWidth="200.0" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.rowIndex="5" GridPane.rowSpan="2">
+              <columns>
+                  <TableColumn fx:id="idTableColumn" prefWidth="64.79994356632233" text="ID" />
+                <TableColumn fx:id="nameTableColumn" prefWidth="123.99999237060547" text="Name" />
+                <TableColumn fx:id="countryTableColumn" prefWidth="140.79998779296875" text="Country" />
+                  <TableColumn fx:id="productTableColumn" prefWidth="161.59991455078125" text="Products" />
+                  <TableColumn fx:id="saleGoalTableColumn" prefWidth="237.60012817382812" text="Sale Goals" />
+              </columns>
+            </TableView>
+            <TextField fx:id="nameTextField" promptText="Name" GridPane.columnIndex="2" GridPane.rowIndex="1">
+               <GridPane.margin>
+                  <Insets left="15.0" right="15.0" />
+               </GridPane.margin>
+            </TextField>
+            <ComboBox fx:id="countryComboBox" prefWidth="150.0" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="2" />
+            <ComboBox fx:id="productComboBox" prefWidth="150.0" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="3" />
+            <Button mnemonicParsing="false" onAction="#filterCompanies" text="Search" textFill="WHITE" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.halignment="CENTER" GridPane.rowIndex="4" />
+         </children>
+      </GridPane>
+   </children>
+</VBox>
